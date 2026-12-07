@@ -179,6 +179,28 @@
     "modelled_70b_audit_usd_per_year_eden": "357-1234",
     "modelled_assumptions": "1,000,000 decisions/day, EDEN verifies all + re-runs 1%, H100 USD 1.99-6.88/h at 40% utilisation"
    }
+  },
+  {
+   "v": 1,
+   "log": "edenrefinery.com/bench/verify-vs-rerun",
+   "i": 8,
+   "t": "2026-12-07T19:56:45Z",
+   "kind": "benchmark",
+   "actor": "github-actions",
+   "input": null,
+   "model": null,
+   "body": {
+    "what": "benchmark: check every decision of a pass vs re-run a 0.09 GFLOP stand-in AI per image",
+    "runner": "Linux x86_64",
+    "tiles": 1000,
+    "rerun_us_per_decision": 6375,
+    "verify_all_ns_per_decision": 2609,
+    "verify_one_us": 203,
+    "checking_cheaper_x": 2444,
+    "modelled_70b_audit_usd_per_year_rerun_all": "35701-123430",
+    "modelled_70b_audit_usd_per_year_eden": "357-1234",
+    "modelled_assumptions": "1,000,000 decisions/day, EDEN verifies all + re-runs 1%, H100 USD 1.99-6.88/h at 40% utilisation"
+   }
   }
  ],
  "seals": [
@@ -285,6 +307,19 @@
    "prev_seal": "5ece480fb44bb00623f31ee7c0b6bbd8e53f8070f9ddb5ae2acbab54d8f33115",
    "note": "weekly benchmark",
    "sig": "610363885ca5fe6d37ea7b32fb656d1a00ee3bd6ef76625f96c78237871d66da74cdc1e59cbc42c1f0c6e8ff6d3b37072bc74b5372cdc8da1114dd93774cd304"
+  },
+  {
+   "v": 1,
+   "type": "seal",
+   "log": "edenrefinery.com/bench/verify-vs-rerun",
+   "seq": 8,
+   "n": 9,
+   "root": "1c30a0f60c99679ddee14f843c3c981f5e673f02971558efdab623f06b5841f3",
+   "t": "2026-12-07T19:56:45Z",
+   "key": "40f497df261b1a10",
+   "prev_seal": "4ff17f95a4f4fa82fef8320883886957286b3abab0fe5af61a419e11b59fa889",
+   "note": "weekly benchmark",
+   "sig": "632c34ce1d42825bca35a6220b5ac7d5bc44cdb53f38860461fc15e460a4661142fb9adfaf06b6efeedb1d763d5d9a3ecacfe6d93533d5c860a5084e1b8f7006"
   }
  ],
  "consistency": [
@@ -317,6 +352,9 @@
    "cd54f7d6f0b632884ed59da6eb3951ac9c8d3c69c37074c487026efffc9f4f87",
    "7a35e4ae3b24c5c6961b2d7f677c8bf09538c1b6dd578ada8b5721799926ae1f",
    "3d1da2d17b6127cb0edab316266e83faa8220878ca560c6a7cf6a11e18e95c2c"
+  ],
+  [
+   "19fbf6bfb2c8d02ab0bd56c84eba59e5ef84c648dc55d4de1da491c510c16d9b"
   ]
  ]
 }
