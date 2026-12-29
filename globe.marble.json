@@ -1,20 +1,20 @@
 {
  "schema": "EDEN-MARBLE-FEED-v1",
  "what": "Every file the edenrefinery.com globe uses, each in a MARBLE/1.0 envelope, hash-chained and sealed by EDEN. Satellite positions drawn from these files are modelled, not received.",
- "sealed_at": "2026-12-29T07:12:30Z",
+ "sealed_at": "2026-12-29T20:00:26Z",
  "count": 10,
- "head": "6fec3d47d7b601a9399621d31a196c6edc84c902bc3d8c52b50ef021022a9780",
+ "head": "2d8a256b5e7a1cfb99e8cfc8b4a754f072c5ddea8ff13fa3812d7ef50cbc6497",
  "pub": "bf0155e868b2df48ede42a0e1bbe7b41d5fc4a267c2cc36686964c65ac2ada33",
  "key": "40f497df261b1a10",
  "stream": [
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "498261e4-4b23-43dd-a263-9738e87d84b7",
+    "event_id": "49eed0d7-0b58-454f-86db-7b6cb131f0e3",
     "event_kind": "ORBIT_DATA",
     "sequence": 0,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -23,14 +23,14 @@
      "operator_version": "1"
     },
     "state": {
-     "input_hash": "613f7044eba48bb6cbebdac607ae35f2eeaff2f2f95a1cab8bca060f04b72aac",
+     "input_hash": "5f7dae634ef53ca9774214c8a3d5899c248b95eae0383528162beb2a4572a89b",
      "output_hash": null,
      "dimension": null
     },
     "payload": {
      "path": "tle.txt",
      "bytes": 27888,
-     "sha256": "613f7044eba48bb6cbebdac607ae35f2eeaff2f2f95a1cab8bca060f04b72aac",
+     "sha256": "5f7dae634ef53ca9774214c8a3d5899c248b95eae0383528162beb2a4572a89b",
      "detail": "166 satellites · CelesTrak"
     },
     "chrysalis": {
@@ -46,7 +46,7 @@
     "keep": {
      "projected": true,
      "projection_score": null,
-     "state_hash": "613f7044eba48bb6cbebdac607ae35f2eeaff2f2f95a1cab8bca060f04b72aac"
+     "state_hash": "5f7dae634ef53ca9774214c8a3d5899c248b95eae0383528162beb2a4572a89b"
     },
     "entropy": {
      "status": "NOT_MEASURED"
@@ -56,18 +56,18 @@
     "ledger": {
      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
      "chain_index": 0,
-     "packet_hash": "7cecb307a8c2f349e43564337b0f2115500e6819e0f4069a7c9873519cebbf83"
+     "packet_hash": "0f19f5a400e8ed5fb707bd3a6adba8f9f90be558a23832531cf145d4c7ac2360"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "db7fd638-6e66-411d-977b-f645c4fc5937",
+    "event_id": "b5561557-5b62-48e8-8eac-7fe175d811dc",
     "event_kind": "RECEPTIONS",
     "sequence": 1,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -76,21 +76,21 @@
      "operator_version": "1"
     },
     "state": {
-     "input_hash": "c0323c9ab89a48b5bbb759694655224c81373c7e7898319c8c5331b925216385",
+     "input_hash": "158c543731e853b28a128e4edad7de7cea542ce05568d439bf13c2c0fa0a3a38",
      "output_hash": null,
      "dimension": null
     },
     "payload": {
      "path": "receptions.json",
-     "bytes": 31225,
-     "sha256": "c0323c9ab89a48b5bbb759694655224c81373c7e7898319c8c5331b925216385",
+     "bytes": 31139,
+     "sha256": "158c543731e853b28a128e4edad7de7cea542ce05568d439bf13c2c0fa0a3a38",
      "detail": "60 real receptions · SatNOGS · EDEN-signed"
     },
     "chrysalis": {
      "status": "NOT_MEASURED"
     },
     "bandwidth": {
-     "raw": 31225,
+     "raw": 31139,
      "effective": null,
      "compression_ratio": null,
      "state": "DELIVERED",
@@ -99,7 +99,7 @@
     "keep": {
      "projected": true,
      "projection_score": null,
-     "state_hash": "c0323c9ab89a48b5bbb759694655224c81373c7e7898319c8c5331b925216385"
+     "state_hash": "158c543731e853b28a128e4edad7de7cea542ce05568d439bf13c2c0fa0a3a38"
     },
     "entropy": {
      "status": "NOT_MEASURED"
@@ -107,20 +107,20 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "7cecb307a8c2f349e43564337b0f2115500e6819e0f4069a7c9873519cebbf83",
+     "previous_hash": "0f19f5a400e8ed5fb707bd3a6adba8f9f90be558a23832531cf145d4c7ac2360",
      "chain_index": 1,
-     "packet_hash": "1c15ab05fd1713cbe7f29aa85d06abdb0a54f2478f7c49ce36084e629e2f8fac"
+     "packet_hash": "ca691e97252d8ea38ab3d0084865cc720da47db9c132b5f9a4ca1e9e6bda3cc6"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "6ba045ae-3c56-4151-b50f-8773b0e155be",
+    "event_id": "33ec6128-d4e7-4b74-baa2-d3ab1aeea949",
     "event_kind": "LAND_OUTLINES",
     "sequence": 2,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -160,20 +160,20 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "1c15ab05fd1713cbe7f29aa85d06abdb0a54f2478f7c49ce36084e629e2f8fac",
+     "previous_hash": "ca691e97252d8ea38ab3d0084865cc720da47db9c132b5f9a4ca1e9e6bda3cc6",
      "chain_index": 2,
-     "packet_hash": "6896ac238105fc7c4e616ab9740e72179054f798bfa0eecbe2413c1ef23a7486"
+     "packet_hash": "37ad75abe4e97eff7a60ad44a35964db17ddd0dd5d1572d80bf73010f0f28508"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "3b015b40-d4b3-449b-93ee-9b1858f25112",
+    "event_id": "64604092-da8a-496e-905b-6ce47480ee3c",
     "event_kind": "EARTH_IMAGERY",
     "sequence": 3,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -213,20 +213,20 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "6896ac238105fc7c4e616ab9740e72179054f798bfa0eecbe2413c1ef23a7486",
+     "previous_hash": "37ad75abe4e97eff7a60ad44a35964db17ddd0dd5d1572d80bf73010f0f28508",
      "chain_index": 3,
-     "packet_hash": "045dbc2318b34eba24b0bcec4448b2a6bd96fb9e9fa6584da2d356fd0b7989d9"
+     "packet_hash": "c266546fc3422f22c5ecf749ebd8f49cf153f4580316a4ca88e4ea1d1bdc74ac"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "f0c2a6a9-e409-42bd-b060-612fa1eddedd",
+    "event_id": "c0838a8a-41b2-4915-aa43-8806335bad04",
     "event_kind": "EARTH_IMAGERY",
     "sequence": 4,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -266,20 +266,20 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "045dbc2318b34eba24b0bcec4448b2a6bd96fb9e9fa6584da2d356fd0b7989d9",
+     "previous_hash": "c266546fc3422f22c5ecf749ebd8f49cf153f4580316a4ca88e4ea1d1bdc74ac",
      "chain_index": 4,
-     "packet_hash": "6d60bee0ea9e1ca726205798ef8c0b2acf680a8284127eb7d88005a734a9007f"
+     "packet_hash": "5acf0abbf2a3ca9e52f4c0b5bf55f75596b14c187869b383933986de44d45946"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "92b77ada-db07-4bc1-bc2c-e70bacf71c04",
+    "event_id": "d4e2b0d7-d954-4c4f-811e-c610b2ebfb0d",
     "event_kind": "EARTH_IMAGERY",
     "sequence": 5,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -319,20 +319,20 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "6d60bee0ea9e1ca726205798ef8c0b2acf680a8284127eb7d88005a734a9007f",
+     "previous_hash": "5acf0abbf2a3ca9e52f4c0b5bf55f75596b14c187869b383933986de44d45946",
      "chain_index": 5,
-     "packet_hash": "e3ccba7f8441cf8160f3ed7b55fdd760aa8b746ff5358976b1375c0d01850570"
+     "packet_hash": "44c6e8f5dfda5f2460d779f4e9640a65fdb4e34cbf242f35ea068eb8bf90c41d"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "0e70184f-76c0-4ef6-baa1-810f1a6ca4a5",
+    "event_id": "8d669d06-5cf9-46c7-88ee-c0f3d5139860",
     "event_kind": "EARTH_IMAGERY",
     "sequence": 6,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -372,20 +372,20 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "e3ccba7f8441cf8160f3ed7b55fdd760aa8b746ff5358976b1375c0d01850570",
+     "previous_hash": "44c6e8f5dfda5f2460d779f4e9640a65fdb4e34cbf242f35ea068eb8bf90c41d",
      "chain_index": 6,
-     "packet_hash": "bd78cadfc5989002d6f3587b87d325367ce5905f54e30a68bc3d46b117a2b50c"
+     "packet_hash": "07ac20ca30253fd33590ae690f3d6cbb16a1bc6fd70a29472602cb0e3f4fdd98"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "d0c355bf-51c1-4c58-9c8e-ec82aac3312b",
+    "event_id": "2f62f3e1-9320-404a-bed1-6bf811690cde",
     "event_kind": "EARTH_IMAGERY",
     "sequence": 7,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -425,20 +425,20 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "bd78cadfc5989002d6f3587b87d325367ce5905f54e30a68bc3d46b117a2b50c",
+     "previous_hash": "07ac20ca30253fd33590ae690f3d6cbb16a1bc6fd70a29472602cb0e3f4fdd98",
      "chain_index": 7,
-     "packet_hash": "0f7a76b4086aa2abae0c98077023cceb58a883fcc03c7862281701780f75a32d"
+     "packet_hash": "5d31e0a10635d3a6df938e303bff8b8c8e827ac452fd7584ff1697b22ee97311"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "2e59003e-5012-4a44-8582-ec4940de3cc6",
+    "event_id": "5d47b2ac-3aba-4d49-ad24-aa98d4f7a887",
     "event_kind": "EARTH_IMAGERY",
     "sequence": 8,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -478,20 +478,20 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "0f7a76b4086aa2abae0c98077023cceb58a883fcc03c7862281701780f75a32d",
+     "previous_hash": "5d31e0a10635d3a6df938e303bff8b8c8e827ac452fd7584ff1697b22ee97311",
      "chain_index": 8,
-     "packet_hash": "9a3c6e52b1f6718a22998b2fab2df7a5c41efed72b2f08a12ce66cd7a7899418"
+     "packet_hash": "5f0ea6d4e92d5d1bcc668c0e923935c9855523bae86a6e1fa8f650667907d054"
     }
    }
   },
   {
    "marble": {
     "schema": "MARBLE/1.0",
-    "event_id": "9ab7f6d6-9b58-405c-8ea9-8ad3c246cb23",
+    "event_id": "7397f3fb-66ae-43c3-8e0d-6b8419cf5726",
     "event_kind": "EARTH_IMAGERY",
     "sequence": 9,
     "time": {
-     "wall_utc": "2026-12-29T07:12:30Z",
+     "wall_utc": "2026-12-29T20:00:26Z",
      "label": "UNTRUSTED"
     },
     "source": {
@@ -531,12 +531,12 @@
     "receipt": null,
     "note": "observes, never alters",
     "ledger": {
-     "previous_hash": "9a3c6e52b1f6718a22998b2fab2df7a5c41efed72b2f08a12ce66cd7a7899418",
+     "previous_hash": "5f0ea6d4e92d5d1bcc668c0e923935c9855523bae86a6e1fa8f650667907d054",
      "chain_index": 9,
-     "packet_hash": "6fec3d47d7b601a9399621d31a196c6edc84c902bc3d8c52b50ef021022a9780"
+     "packet_hash": "2d8a256b5e7a1cfb99e8cfc8b4a754f072c5ddea8ff13fa3812d7ef50cbc6497"
     }
    }
   }
  ],
- "sig": "bb2c75eb15e25bde54c47a7f299264f380fd67ba81d7357b188c4ea0070334070e2964a0c21da20d737a6cfbab8c78a2e258a1dcd4e88843f7654da154390108"
+ "sig": "35221d6ae36608a049ee1251ebc291c2b8725141ae1d05098daa656ccf7f4156515c9668c222e1180e90227824a80fbbe9127338a3dcf487e572f9b3ce9c010e"
 }
